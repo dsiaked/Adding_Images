@@ -1,4 +1,4 @@
-# Homework #5 Image Stitching
+# Adding Images
 
 ## 1. 과제 목표
 주어진 3장의 이미지를 자동으로 정합하여 하나의 큰 파노라마 이미지를 생성한다.
